@@ -6,3 +6,13 @@ Este tutorial faz parte do produto tecnológico gerado nos resultados da pesquis
 IMPACTOS NOS EVENTOS EXTREMOS NA CIDADE DE MACAÉ/RJ. 
 
 O programa de pós-graduação em Clima e Energia (PPGC&E) é ministrado pelo Laboratório de Meteorologia da Universidade Estadual do Note Fluminense - LAMET/UENF
+
+------
+
+This page aims to share a tutorial on developing intense rainfall equations, also known as IDF equations, as they relate rainfall intensities, durations, and frequencies. It is intended to support the dissemination of methodologies for analyzing intense rainfall, as well as the development of IDF equations for locations of interest.
+
+The tutorial is presented through an R-based script and is available in the file "Script 01 - Tutorial for Developing IDF Equations".
+
+This tutorial is part of the technological output generated from the results of a master's dissertation research in Climate and Energy, entitled: HYDROMETEOROLOGICAL ANALYSIS OF INTENSE RAINFALL AND ITS IMPACTS ON EXTREME EVENTS IN THE CITY OF MACAÉ/RJ.
+
+The postgraduate program in Climate and Energy (PPGC&E) is offered by the Meteorology Laboratory of the State University of Northern Fluminense – LAMET/UENF.
